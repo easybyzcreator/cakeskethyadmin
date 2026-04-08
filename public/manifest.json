@@ -1,0 +1,20 @@
+{
+  "name": "Cakes Kethy",
+  "short_name": "Cakes Kethy",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#725a36",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/dw7wj4tz/patitour-2026-03-20-T123352-431.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.ibb.co/dw7wj4tz/patitour-2026-03-20-T123352-431.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
